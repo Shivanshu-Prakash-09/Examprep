@@ -3647,5 +3647,627 @@
     "pages": 8
    }
   ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Software_Verification_Validation_and_Testing",
+  "papers": [
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Oct2025_SE487T.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025 (SE-487T)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Nov2025_SUPP_SE487T.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary, SE-487T)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Software_Verification_Validation_and_Testing",
+  "papers": [
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Oct2025_SE487T.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025 (SE-487T)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_MID_Nov2025_SUPP_SE487T.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary, SE-487T)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Verification_Validation_and_Testing_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Web_Mining",
+  "papers": [
+   {
+    "file": "SEM7_Web_Mining_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 2
+   },
+   {
+    "file": "SEM7_Web_Mining_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Web_Mining",
+  "papers": [
+   {
+    "file": "SEM7_Web_Mining_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 2
+   },
+   {
+    "file": "SEM7_Web_Mining_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Web_Mining_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Distributed_Systems_and_Cloud_Computing",
+  "papers": [
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Distributed_Systems_and_Cloud_Computing",
+  "papers": [
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Distributed_Systems_and_Cloud_Computing_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Mining_Software_Repositories_and_Predictive_Modelling",
+  "papers": [
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Mining_Software_Repositories_and_Predictive_Modelling",
+  "papers": [
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Oct2024.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Oct",
+    "title": "Mid Term Oct 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Mining_Software_Repositories_and_Predictive_Modelling_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Software_Engineering_Standards",
+  "papers": [
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Oct2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Software_Engineering_Standards",
+  "papers": [
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Oct2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_MID_Nov2024_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2024,
+    "month": "Nov",
+    "title": "Mid Term Nov 2024 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Software_Engineering_Standards_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Principles_of_Entrepreneurship_Mindset",
+  "papers": [
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Principles_of_Entrepreneurship_Mindset",
+  "papers": [
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_END_Jan2026.pdf",
+    "exam_type": "end",
+    "year": 2026,
+    "month": "Jan",
+    "title": "End Term Jan 2026",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_END_Dec2024.pdf",
+    "exam_type": "end",
+    "year": 2024,
+    "month": "Dec",
+    "title": "End Term Dec 2024",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_MID_Oct2025.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Oct",
+    "title": "Mid Term Oct 2025",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   },
+   {
+    "file": "SEM7_Principles_of_Entrepreneurship_Mindset_FULL.pdf",
+    "exam_type": null,
+    "year": null,
+    "month": null,
+    "title": "Full Previous Years (all papers merged)",
+    "merged": true,
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "branch": "CSE",
+  "semester": 7,
+  "folder_name": "Data_Science_using_R",
+  "papers": [
+   {
+    "file": "SEM7_Data_Science_using_R_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "branch": "IT",
+  "semester": 7,
+  "folder_name": "Data_Science_using_R",
+  "papers": [
+   {
+    "file": "SEM7_Data_Science_using_R_MID_Nov2025_SUPP.pdf",
+    "exam_type": "mid",
+    "year": 2025,
+    "month": "Nov",
+    "title": "Mid Term Nov 2025 (Supplementary)",
+    "pages": 1
+   }
+  ]
  }
 ]
